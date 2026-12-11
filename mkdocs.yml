@@ -1,0 +1,13 @@
+site_name: DevOps Operations Handbook
+site_description: Учебная документация по проверке и публикации изменений
+site_author: Камышная А. А.
+site_url: https://na22ka.github.io/devops-docs/
+repo_name: Na22Ka/devops-docs
+repo_url: https://github.com/Na22Ka/devops-docs
+theme:
+  name: mkdocs
+  locale: ru
+nav:
+  - Главная: index.md
+  - Эксплуатация: runbook.md
+  - Журнал инцидентов: incidents.md
