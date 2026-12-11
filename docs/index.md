@@ -9,3 +9,5 @@ Pylint проверяет Python-код. После слияния в `main` MkD
 - [Журнал инцидентов](incidents.md)
 
 [Эксплуатация после выпуска](runbook.md)
+
+[Контрольная ссылка](missing-page.md)
