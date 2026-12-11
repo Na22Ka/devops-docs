@@ -8,4 +8,4 @@ Pylint проверяет Python-код. После слияния в `main` MkD
 - [Эксплуатация](runbook.md)
 - [Журнал инцидентов](incidents.md)
 
-[Новая страница](missing-page.md)
+[Эксплуатация после выпуска](runbook.md)
